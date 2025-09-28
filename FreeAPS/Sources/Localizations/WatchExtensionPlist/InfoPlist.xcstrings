@@ -1,0 +1,471 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "iAPS WatchKit Extension"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "FreeAPSWatch WatchKit Extension"
+          }
+        }
+      }
+    },
+    "NSHealthClinicalHealthRecordsShareUsageDescription" : {
+      "comment" : "Privacy - Health Records Usage Description",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affinché l'app iAPS funzioni su Apple Watch, assicurati di aver abilitato le autorizzazioni di HealthKit."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Om ervoor te zorgen dat de iAPS app werkt op de Apple Watch, zorg ervoor dat je GezondheidsKit rechten hebt ingeschakeld."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы приложение iAPS работало на Apple Watch, пожалуйста, убедитесь, что вы включили разрешение HealthKit."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby aplikácia iAPS fungovala na Apple Watch, uistite sa, že máte povolený prístup k HealthKit."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "För att iAPS-appen ska fungera på Apple Watch, behöver du tillåta vissa HealthKit-behörigheter."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щоб програма iAPS працювала на Apple Watch, переконайтеся, що ви ввімкнули дозволи HealthKit."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để ứng dụng iAPS hoạt động trên Apple Watch, hãy đảm bảo rằng bạn đã bật quyền HealthKit."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        }
+      }
+    },
+    "NSHealthShareUsageDescription" : {
+      "comment" : "Privacy - Health Share Usage Description",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affinché l'app iAPS funzioni su Apple Watch, assicurati di aver abilitato le autorizzazioni di HealthKit."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Om ervoor te zorgen dat de iAPS app werkt op de Apple Watch, zorg ervoor dat je GezondheidsKit rechten hebt ingeschakeld."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы приложение iAPS работало на Apple Watch, пожалуйста, убедитесь, что вы включили разрешение HealthKit."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby aplikácia iAPS fungovala na Apple Watch, uistite sa, že máte povolený prístup k HealthKit."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "För att iAPS-appen ska fungera på Apple Watch, behöver du tillåta vissa HealthKit-behörigheter."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щоб програма iAPS працювала на Apple Watch, переконайтеся, що ви ввімкнули дозволи HealthKit."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để ứng dụng iAPS hoạt động trên Apple Watch, hãy đảm bảo rằng bạn đã bật quyền HealthKit."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription" : {
+      "comment" : "Privacy - Health Update Usage Description",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affinché l'app iAPS funzioni su Apple Watch, assicurati di aver abilitato le autorizzazioni di HealthKit."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Om ervoor te zorgen dat de iAPS app werkt op de Apple Watch, zorg ervoor dat je GezondheidsKit rechten hebt ingeschakeld."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чтобы приложение iAPS работало на Apple Watch, пожалуйста, убедитесь, что вы включили разрешение HealthKit."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby aplikácia iAPS fungovala na Apple Watch, uistite sa, že máte povolený prístup k HealthKit."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "För att iAPS-appen ska fungera på Apple Watch, behöver du tillåta vissa HealthKit-behörigheter."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щоб програма iAPS працювала на Apple Watch, переконайтеся, що ви ввімкнули дозволи HealthKit."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Để ứng dụng iAPS hoạt động trên Apple Watch, hãy đảm bảo rằng bạn đã bật quyền HealthKit."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For the iAPS app to work on the Apple Watch, please ensure that you have enabled HealthKit permissions."
+          }
+        }
+      }
+    },
+    "NSHumanReadableCopyright" : {
+      "comment" : "Copyright (human-readable)",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : ""
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

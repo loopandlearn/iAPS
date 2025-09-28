@@ -1,0 +1,2212 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ Range" : {
+      "comment" : "Format for correction range override therapy setting card",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Interval"
+          }
+        }
+      }
+    },
+    "%1$@ will deliver basal and recommend bolus insulin only if your glucose is predicted to be above this limit for the next three hours." : {
+      "comment" : "Descriptive format string for glucose safety limit (1: app name)",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ va livra bazala şi bolusul recomandat numai dacă glucoza este estimată a fi peste această limită pentru următoarele trei ore."
+          }
+        }
+      }
+    },
+    "%1$@%2$@%3$@" : {
+      "comment" : "String format for value with units (1: value, 2: separator, 3: units)",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@%2$@%3$@"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@%2$@%3$@"
+          }
+        }
+      }
+    },
+    "A value you have entered is higher than what is typically recommended for most people." : {
+      "comment" : "Descriptive text for guardrail high value warning for schedule interface",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valoarea pe care ați introdus-o este mai mare decât cea recomandată de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "A value you have entered is lower than what is typically recommended for most people." : {
+      "comment" : "Descriptive text for guardrail low value warning for schedule interface",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valoarea pe care ați introdus-o este mai mica decât cea recomandată de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "Afrezza" : {
+      "comment" : "Brand name for afrezza insulin type\nTitle for Afrezza insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza"
+          }
+        }
+      }
+    },
+    "Afrezza is an ultra rapid-acting mealtime insulin that is breathed in through your lungs using an oral inhaler and made by MannKind" : {
+      "comment" : "Description for afrezza insulin type",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza هو أنسولين فائق السرعة يُستخدم في أوقات الوجبات، ويُستَنشَق عن طريق الرئتين باستخدام جهاز استنشاق فموي، من إنتاج شركة MannKind"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza er en ultrahurtigt virkende måltidsinsulin, som indåndes gennem lungerne ved hjælp af en oral inhalator og fremstilles af MannKind."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza ist ein ultraschnell wirkendes Mahlzeiteninsulin, das mit einem oralen Inhalator durch Ihre Lungen eingeatmet wird und von MannKind hergestellt wird."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza es una insulina de acción ultrarrápida que se inhala a través de los pulmones mediante un inhalador oral, fabricado por MannKind."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza is an ultra rapid-acting mealtime insulin that is breathed in through your lungs using an oral inhaler and made by MannKind"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza est une insuline prandiale à action ultra rapide qui est inhalée par vos poumons à l'aide d'un inhalateur oral et fabriquée par MannKind."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza is an ultra rapid-acting mealtime insulin that is breathed in through your lungs using an oral inhaler and made by MannKind"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza is an ultra rapid-acting mealtime insulin that is breathed in through your lungs using an oral inhaler and made by MannKind"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza è un'insulina prandiale ad azione ultra rapida che viene inalata attraverso i polmoni utilizzando un inalatore orale e prodotta da MannKind"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza er et ultrahurtigvirkende måltidsinsulin som pustes inn gjennom lungene ved hjelp av en oral inhalator og laget av MannKind"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza is een ultrasnelwerkende maaltijdinsuline die via je longen wordt ingeademd met een orale inhalator en wordt gemaakt door MannKind"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza to ultraszybko działająca doposiłkowa insulina wziewna, którą wdycha się przy użyciu doustnego inhalatora, wytwarzana przez firmę MannKind."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza is an ultra rapid-acting mealtime insulin that is breathed in through your lungs using an oral inhaler and made by MannKind"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza este o insulină cu acțiune ultra rapidă în timpul mesei, care este inspirată prin plămâni folosind un inhalator oral și produsă de MannKind."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza - это инсулин сверхбыстрого действия во время еды, который вдыхается через легкие с помощью перорального ингалятора и производится MannKind"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza je ultrarýchlo pôsobiaci bolusový inzulín, ktorý sa vdychuje cez pľúca pomocou perorálneho inhalátora vyrábaný spoločnosťou MannKind"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza är ett ultrasnabbverkande insulin som andas in genom lungorna med hjälp av en oral inhalator och tillverkas av MannKind"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza, oral bir inhaler kullanılarak akciğerlerinizden solunan ve MannKind tarafından üretilen ultra hızlı etkili bir öğün insülinidir."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza là loại insulin tác dụng cực nhanh dùng vào bữa ăn, được hít vào phổi bằng ống hít và được sản xuất bởi MannKind"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afrezza is an ultra rapid-acting mealtime insulin that is breathed in through your lungs using an oral inhaler and made by MannKind"
+          }
+        }
+      }
+    },
+    "Apidra" : {
+      "comment" : "Brand name for apidra insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra"
+          }
+        }
+      }
+    },
+    "Apidra (insulin glulisine)" : {
+      "comment" : "Title for Apidra insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulină glulisine)"
+          }
+        }
+      }
+    },
+    "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis " : {
+      "comment" : "Description for apidra insulin type",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (الأنسولين جلوليسين) هو أنسولين سريع المفعول من إنتاج شركة Sanofi-aventis"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) er en hurtigtvirkende insulin fremstillet af Sanofi-aventis "
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (Insulinglulisin) ist ein schnell wirkendes Insulin, das von Sanofi-aventis hergestellt wird"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulina glulisina) es una insulina de acción rápida fabricada por Sanofi-aventis"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insuline glulisine) est une insuline à action rapide fabriquée par Sanofi-Aventis "
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulina glulisina) è un'insulina ad azione rapida prodotta da Sanofi-aventis"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisin) er et hurtigvirkende insulin laget av Sanofi-aventis"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insuline glulisine) is een snelwerkende insuline gemaakt door Sanofi-aventis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulina glulizynowa) to szybko działająca insulina firmy Sanofi-Aventis."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulina glulizină) este o insulină cu acțiune rapidă produsă de Sanofi-aventis"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Апидра (инсулин глюлизин) - это инсулин быстрого действия, производимый Sanofi-aventis "
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra je rýchlo pôsobiaci inzulín glulizín vyrábaný spoločnosťou Sanofi"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) är ett snabbverkande insulin gjort av Sanofi-aventis"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insülin glulisine) Sanofi-aventis tarafından üretilen hızlı etkili bir insülindir"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) là một loại insulin tác dụng nhanh do Sanofi-aventis sản xuất"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apidra (insulin glulisine) is a rapid-acting insulin made by Sanofi-aventis"
+          }
+        }
+      }
+    },
+    "Authorization Denied" : {
+      "comment" : "The error description describing when Health sharing was denied",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証が拒否されました"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorizare refuzată"
+          }
+        }
+      }
+    },
+    "Basal" : {
+      "comment" : "Title for basal dose type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bazală"
+          }
+        }
+      }
+    },
+    "Basal Rates" : {
+      "comment" : "Title text for basal rates",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Úrovně bazálu"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基礎レート"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rate bazale"
+          }
+        }
+      }
+    },
+    "Bolus" : {
+      "comment" : "Title for bolus dose type",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ボーラス"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus"
+          }
+        }
+      }
+    },
+    "Carb Ratios" : {
+      "comment" : "Title text for carb ratios",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carb Ratios"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raport carbohidrați/insulină"
+          }
+        }
+      }
+    },
+    "com.loudnate.CarbKit.deleteCarbEntryUnownedErrorDescription" : {
+      "comment" : "The description of an error returned when attempting to delete a sample not shared by the current app",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Authorization Denied"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "認証が拒否されました"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorizare refuzată"
+          }
+        }
+      }
+    },
+    "com.loudnate.carbKit.sharingDeniedErrorRecoverySuggestion" : {
+      "comment" : "The error recovery suggestion when attempting to delete a sample not shared by the current app",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This sample can be deleted from the Health app"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This sample can be deleted from the Health app"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acest exemplu poate fi șters din aplicația Sănătate"
+          }
+        }
+      }
+    },
+    "Communication Failure" : {
+      "comment" : "Generic pump error description",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通信エラー"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eroare de comunicare"
+          }
+        }
+      }
+    },
+    "Communications interrupted during insulin delivery command." : {
+      "comment" : "Failure reason for uncertain delivery",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comunicații întrerupte în timpul comenzii de livrare a insulinei."
+          }
+        }
+      }
+    },
+    "Connection Failure" : {
+      "comment" : "Generic pump error description",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続エラー"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eroare de conectare"
+          }
+        }
+      }
+    },
+    "Correction Range" : {
+      "comment" : "Title text for glucose target range",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ターゲット範囲"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval țintă pentru corecție"
+          }
+        }
+      }
+    },
+    "Correction Range is the glucose value (or range of values) that you want %1$@ to aim for in adjusting your basal insulin and helping you calculate your boluses." : {
+      "comment" : "Descriptive text for glucose target range (1: app name)",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalul de corecție este valoarea glicemiei (sau intervalul de valori) spre care doriți ca %1$@ să țintească în ajustarea insulinei bazale și în calculul bolusurilor."
+          }
+        }
+      }
+    },
+    "Critical Update" : {
+      "comment" : "Description of critical software update needed",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizare critică"
+          }
+        }
+      }
+    },
+    "Delivery Limits" : {
+      "comment" : "Title text for delivery limits",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limity podávání"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "注入限度"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limite de livrare"
+          }
+        }
+      }
+    },
+    "Device Refused" : {
+      "comment" : "Generic pump error description",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "機器拒否"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dispozitiv refuzat"
+          }
+        }
+      }
+    },
+    "Ensure carb data exists for the specified date" : {
+      "comment" : "Recovery suggestion for a no data error",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "指定した日に糖質のデータがあるか確認してください"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asigurați-vă că există date despre carbohidrați pentru data specificată"
+          }
+        }
+      }
+    },
+    "Falling" : {
+      "comment" : "Glucose trend down",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "降下"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În scădere"
+          }
+        }
+      }
+    },
+    "Falling fast" : {
+      "comment" : "Glucose trend down-down",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "急降下"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În scădere rapidă"
+          }
+        }
+      }
+    },
+    "Falling very fast" : {
+      "comment" : "Glucose trend down-down-down",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "超急降下"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În scădere foarte rapidă"
+          }
+        }
+      }
+    },
+    "Fiasp" : {
+      "comment" : "Brand name for fiasp insulin type\nTitle for Fiasp insulin type",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp"
+          }
+        }
+      }
+    },
+    "Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk" : {
+      "comment" : "Description for fiasp insulin type",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp هو تركيبة من أنسولين أسبارت مخصصة لوقت الوجبات، مع إضافة النيكوتيناميد (فيتامين B3)، من إنتاج شركة Novo Nordisk"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp er et måltidsinsulin aspart med tilsætning af nicotinamid (vitamin B3) fremstillet af Novo Nordisk"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp ist eine von Novo Nordisk hergestellte Insulin aspart-Variante zur Mahlzeit mit dem Zusatz von Nicotinamid (Vitamin B3)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp es una formulación de insulina Aspart con nicotinamida (vitamina B3) fabricada por Novo Nordisk."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp on Novo Nordiskin valmistama aterianaikainen aspartinsuliinivalmiste, johon on lisätty nikotiiniamidia (B3-vitamiini)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp est une formulation d'insuline asparte prandiale avec ajout de nicotinamide (vitamine B3) qui est produite par Novo Nordisk"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp è una formulazione di insulina ad azione rapida con un l'aggiunta di Nicotinamide (vitamina B3) prodotta da Novo Nordisk. "
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp er en måltidsformulering av insulin aspart i tillegg til nikotinamid (vitamin B3) laget av Novo Nordisk"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp is een maaltijdinsuline aspart formule met de toevoeging van nicotinamide (vitamine B3) gemaakt door Novo Nordisk"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp to insulina aspart do posiłków z dodatkiem nikotynamidu (witaminy B3) firmy Novo Nordisk."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp este o formă de insulină aspart administrată în timpul mesei, cu adaos de nicotinamidă (vitamina B3) produsă de Novo Nordisk"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp - это препарат инсулин аспарт с добавлением никотинамида (витамина B3) производства Novo Nordisk"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp je bolusový inzulín aspartát s prídavkom nikotínamidu (vitamín B3) vyrábaný spoločnosťou Novo Nordisk"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp är ett snabbverkande insulin-aspart med tillägg av nikotinamid (vitamin B3) från Novo Nordisk"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp, Novo Nordisk tarafından üretilen nikotinamid (B3 vitamini) ilaveli bir öğün insülin aspart formülasyonudur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp là một công thức insulin aspart dùng trong bữa ăn có bổ sung nicotinamide (vitamin B3) do Novo Nordisk sản xuất"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiasp is a mealtime insulin aspart formulation with the addition of nicotinamide (vitamin B3) made by Novo Nordisk"
+          }
+        }
+      }
+    },
+    "Flat" : {
+      "comment" : "Glucose trend flat",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "平坦"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Constantă"
+          }
+        }
+      }
+    },
+    "For fast acting insulin, %1$@ assumes it is actively working for 6 hours. You can choose from different models for the peak activity." : {
+      "comment" : "Descriptive text for fast acting insulin model (1: app name)",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pentru insulina cu acțiune rapida, %1$@ presupune ca funcționează activ timp de 6 ore. Poți alege dintre modele diferite pentru vârful acțiunii."
+          }
+        }
+      }
+    },
+    "g/U" : {
+      "comment" : "The short unit display string for grams per U",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "g/U"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "g/U"
+          }
+        }
+      }
+    },
+    "Glucose Safety Limit" : {
+      "comment" : "Title text for glucose safety limit",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limita de siguranță a glicemiei"
+          }
+        }
+      }
+    },
+    "Hour" : {
+      "comment" : "The long unit display string for a singular hour",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oră"
+          }
+        }
+      }
+    },
+    "Hours" : {
+      "comment" : "The long unit display string for hours",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ore"
+          }
+        }
+      }
+    },
+    "Humalog" : {
+      "comment" : "Brand name for humalog insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog"
+          }
+        }
+      }
+    },
+    "Humalog (insulin lispro)" : {
+      "comment" : "Title for Humalog insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulină lispro)"
+          }
+        }
+      }
+    },
+    "Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly" : {
+      "comment" : "Description for humalog insulin type",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (الأنسولين ليزبرو) هو أنسولين سريع المفعول من إنتاج شركة Eli Lilly"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) er et hurtigtvirkende insulin fremstillet af Eli Lilly"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (Insulin Lispro) ist ein schnell wirkendes Insulin, das von Eli Lilly hergestellt wird"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulina lispro) es una insulina de acción rápida fabricada por Eli Lilly"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insuline lispro) est une insuline à action rapide fabriquée par Eli Lilly"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin Lispro) è una insulina ad azione rapida prodotta dalla Ely Lilly"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) er et hurtigvirkende insulin laget av Eli Lilly"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insuline lispro) is een snelwerkende insuline gemaakt door Eli Lilly"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulina lispro) to szybko działająca insulina firmy Eli Lilly"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulina lispro) este o insulină cu acțiune rapidă produsă de Eli Lilly"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хумалог (инсулин лизпро) - это инсулин быстрого действия, производимый компанией Eli Lilly."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog je rýchlo pôsobiaci inzulín lispro vyrábaný spoločnosťou Eli Lilly"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) är ett snabbverkande insulin tillverkat av Eli Lilly"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insülin lispro), Eli Lilly tarafından üretilen hızlı etkili bir insülindir"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) là một loại insulin tác dụng nhanh do Eli Lilly sản xuất"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humalog (insulin lispro) is a rapid-acting insulin made by Eli Lilly"
+          }
+        }
+      }
+    },
+    "Insulin Model" : {
+      "comment" : "Title text for fast acting insulin model",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インスリンモデル"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modelul de insulină"
+          }
+        }
+      }
+    },
+    "Insulin Sensitivities" : {
+      "comment" : "Title text for insulin sensitivity",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インスリン効果値"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Factor de sensibilitate la insulină"
+          }
+        }
+      }
+    },
+    "Invalid Configuration" : {
+      "comment" : "Generic pump error description",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンフィグレーションが無効"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurație invalidă"
+          }
+        }
+      }
+    },
+    "Lyumjev" : {
+      "comment" : "Brand name for lyumjev insulin type\nTitle for Lyumjev insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev"
+          }
+        }
+      }
+    },
+    "Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly" : {
+      "comment" : "Description for lyumjev insulin type",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev هو تركيبة من أنسولين ليزبرو مخصصة لوقت الوجبات، مع إضافة السيترات والتريبروستينيل، من إنتاج شركة Eli Lilly"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev er en måltidsinsulin lispro med tilsætning af citrat og treprostinil fremstillet af Eli Lilly"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev ist eine Insulin-Lispro-Variante zur Mahlzeit mit dem Zusatz von Citrat und Treprostinil, hergestellt von Eli Lilly"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev es una formulación de insulina Lispro que incluye la adición de citrato y treprostinil fabricada por Eli Lilly"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev est une formulation d'insuline lispro prandiale avec ajout de citrate et de tréprostinil fabriqué par Eli Lilly"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev e' una formulazione veloce di insulina lispro (humalog) con due additivi: un citrato e Treprostinil, prodotta dalla compagnia Eli Lilly "
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev er en insulin lispro-formulering for måltider med tillegg av citrat og treprostinil laget av Eli Lilly"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev is een maaltijdinsuline lispro formule met de toevoeging van citraat en treprostinil gemaakt door Eli Lilly"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev to preparat insuliny lispro do posiłków z dodatkiem cytrynianu i treprostinilu wyprodukowany przez firmę Eli Lilly."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev este o formulă de insulină lispro la masă, cu adaos de citrat și treprostinil, produse de Eli Lilly"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev представляет собой лекарственную форму инсулина лизпро для приема пищи с добавлением цитрата и трепростинила производства Eli Lilly."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev je bolusový inzulín lispro s prídavkom citrátu a treprostinilu vyrábaný spoločnosťou Eli Lilly"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev är ett snabbverkande insulin med tillägg av citrat och treprostinil som gjorts av Eli Lilly"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev, Eli Lilly tarafından üretilen sitrat ve treprostinil ilaveli bir öğün insülin lispro formülasyonudur"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev là một công thức insulin lispro dùng cho bữa ăn có bổ sung citrate và treprostinil do Eli Lilly sản xuất"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyumjev is a mealtime insulin lispro formulation with the addition of citrate and treprostinil made by Eli Lilly"
+          }
+        }
+      }
+    },
+    "Make sure your pump is within communication range of your phone." : {
+      "comment" : "Recovery suggestion for uncertain delivery",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asigură-te că pompa ta se află în raza de comunicare a telefonului."
+          }
+        }
+      }
+    },
+    "Maximum Basal Rate" : {
+      "comment" : "Title text for maximum basal rate configuration",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大基礎レート"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rată bazală maximă"
+          }
+        }
+      }
+    },
+    "Maximum Basal Rate is the highest temporary basal rate %1$@ is allowed to set." : {
+      "comment" : "Descriptive text for maximum basal rate (1: app name)",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rata bazală maximă este cea mai mare rată bazală temporară pe care %1$@ are voie să o seteze."
+          }
+        }
+      }
+    },
+    "Maximum Bolus" : {
+      "comment" : "Title text for maximum bolus configuration",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最大ボーラス"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus maxim"
+          }
+        }
+      }
+    },
+    "Maximum Bolus is the highest bolus amount you can deliver at one time to cover carbs or bring down high glucose." : {
+      "comment" : "Descriptive text for maximum bolus",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolusul maxim este cea mai mare cantitate de insulina pe care o poți livra instantaneu pentru a acoperi carbohidrați sau pentru a corecta o glicemie mare."
+          }
+        }
+      }
+    },
+    "mg/dL/U" : {
+      "comment" : "The short unit display string for milligrams per deciliter per U",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mg/dL/U"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mg/dL/U"
+          }
+        }
+      }
+    },
+    "mmol/L" : {
+      "comment" : "The short unit display string for millimoles per liter",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mmol/L"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mmol/L"
+          }
+        }
+      }
+    },
+    "mmol/L/U" : {
+      "comment" : "The short unit display string for millimoles per liter per U",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mmol/L/U"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mmol/L/U"
+          }
+        }
+      }
+    },
+    "Needs Attention" : {
+      "comment" : "Sensor state description for the non-valid state",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "注意してください"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Necesită atenție"
+          }
+        }
+      }
+    },
+    "No Update" : {
+      "comment" : "Description of no software update needed",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicio actualizare"
+          }
+        }
+      }
+    },
+    "No values found" : {
+      "comment" : "Describes an error for no data found in a CarbStore request",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "値が見つかりません"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu s-au găsit valori"
+          }
+        }
+      }
+    },
+    "Novolog" : {
+      "comment" : "Brand name for novolog insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Novolog"
+          }
+        }
+      }
+    },
+    "Novolog (insulin aspart)" : {
+      "comment" : "Title for Novolog insulin type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Novolog (insulină aspart)"
+          }
+        }
+      }
+    },
+    "NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk" : {
+      "comment" : "Description for novolog insulin type",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (الأنسولين أسبارت) هو أنسولين سريع المفعول من إنتاج شركة Novo Nordisk"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) er et hurtigtvirkende insulin fremstillet af Novo Nordisk"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (Insulin Aspart) ist ein schnell wirkendes Insulin von Novo Nordisk"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulina Aspart) es una insulina de acción rápida fabricada por Novo Nordisk"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insuline asparte) est une insuline à action rapide fabriquée par Novo Nordisk"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulina aspart) è un'insulina ad azione rapida prodotta da Novo Nordisk"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) er et hurtigvirkende insulin laget av Novo Nordisk"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insuline aspart) is een snelwerkende insuline gemaakt door Novo Nordisk"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulina aspart) to szybko działająca insulina firmy Novo Nordisk."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulină aspart) este o insulină cu acțiune rapidă produsă de Novo Nordisk"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (инсулин аспарт) - инсулин быстрого действия производства Novo Nordisk"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog je rýchlo pôsobiaci inzulín aspartát vyrábaný spoločnosťou Novo Nordisk"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) är ett snabbverkande insulin tillverkat av Novo Nordisk"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insülin aspart), Novo Nordisk tarafından üretilen hızlı etkili bir insülindir."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) là một loại insulin tác dụng nhanh do Novo Nordisk sản xuất"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NovoLog (insulin aspart) is a rapid-acting insulin made by Novo Nordisk"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "comment" : "Sensor state description for the valid state",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "One or more of the values you have entered is outside of what is typically recommended for most people." : {
+      "comment" : "Descriptive text for saving settings outside the recommended range",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unele dintre valorile introduse sunt în afara a ceea ce este recomandat de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "Please re-enable sharing in Health" : {
+      "comment" : "The error recovery suggestion when Health sharing was denied",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘルスケアの共有を有効にしてください"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vă rugăm să re-activați partajarea datelor în Sănătate"
+          }
+        }
+      }
+    },
+    "Pre-Meal" : {
+      "comment" : "Title for pre-meal mode",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "食前"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preprandial"
+          }
+        }
+      }
+    },
+    "Recommended Update" : {
+      "comment" : "Description of supported software update needed",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizare recomandată"
+          }
+        }
+      }
+    },
+    "Resumed" : {
+      "comment" : "Title for resume dose type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reluat"
+          }
+        }
+      }
+    },
+    "Rising" : {
+      "comment" : "Glucose trend up",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上昇"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În creștere"
+          }
+        }
+      }
+    },
+    "Rising fast" : {
+      "comment" : "Glucose trend up-up",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "急上昇"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În creștere rapidă"
+          }
+        }
+      }
+    },
+    "Rising very fast" : {
+      "comment" : "Glucose trend up-up-up",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "超急上昇"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În creștere foarte rapidă"
+          }
+        }
+      }
+    },
+    "Some of the values you have entered are outside of what is typically recommended for most people." : {
+      "comment" : "Descriptive text for guardrail high value warning for schedule interface",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câteva dintre valorile introduse sunt în afara a ceea ce este recomandat de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "Suspended" : {
+      "comment" : "Title for suspend dose type",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pozastaveno"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一時停止"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suspendat"
+          }
+        }
+      }
+    },
+    "Temp Basal" : {
+      "comment" : "Title for temp basal dose type",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bazală temporară"
+          }
+        }
+      }
+    },
+    "Temporarily lower your glucose target before a meal to impact post-meal glucose spikes." : {
+      "comment" : "Descriptive text for pre-meal correction range override",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduceți temporar glicemia țintă înainte de masă pentru a avea un impact asupra vârfurilor postprandiale."
+          }
+        }
+      }
+    },
+    "Temporarily raise your glucose target before, during, or after physical activity to reduce the risk of low glucose events." : {
+      "comment" : "Descriptive text for workout correction range override",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creșteți temporar valoarea ținta a glicemiei înainte, în timpul sau după activitatea fizică pentru a reduce riscul de apariție a hipoglicemiei."
+          }
+        }
+      }
+    },
+    "The currently selected fast acting insulin model will be used as a default." : {
+      "comment" : "Description for Unset insulin type",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيتم استخدام نموذج الأنسولين سريع المفعول المحدد حالياً كافتراضي."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il modello di insulina ad azione rapida attualmente selezionato sarà usato come predefinito."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het momenteel gekozen model voor snelle insuline zal worden gebruikt als standaard."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбранная модель быстродействующего инсулина будет использоваться по умолчанию."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Použije sa aktuálne vybraný model rýchlopôsobiaceho inzulínu."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Den nuvarande snabbverkande insulinmodellen kommer att användas som standard."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mô hình insulin tác dụng nhanh hiện đang được chọn sẽ được sử dụng làm mặc định."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The currently selected fast acting insulin model will be used as a default."
+          }
+        }
+      }
+    },
+    "The value you have entered is higher than what is typically recommended for most people." : {
+      "comment" : "Descriptive text for guardrail high value warning",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valoarea pe care ați introdus-o este mai mare decât cea recomandată de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "The value you have entered is lower than what is typically recommended for most people." : {
+      "comment" : "Descriptive text for guardrail low value warning",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valoarea pe care ați introdus-o este mai mica decât cea recomandată de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "The values you have entered are outside of what is typically recommended for most people." : {
+      "comment" : "Descriptive text for guardrail high value warning",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valorile introduse sunt în afara a ceea ce este recomandat de obicei pentru majoritatea oamenilor."
+          }
+        }
+      }
+    },
+    "U" : {
+      "comment" : "The short unit display string for international units of insulin",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U"
+          }
+        }
+      }
+    },
+    "U/hr" : {
+      "comment" : "The short unit display string for international units of insulin per hour",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U/時"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U/oră"
+          }
+        }
+      }
+    },
+    "Uncertain Delivery" : {
+      "comment" : "Error description for uncertain delivery",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Livrare incertă"
+          }
+        }
+      }
+    },
+    "Unit" : {
+      "comment" : "The long unit display string for a singular international unit of insulin",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unit"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unități"
+          }
+        }
+      }
+    },
+    "Unit/hour" : {
+      "comment" : "The long unit display string for a singular international unit of insulin per hour",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unit/hour"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unități/oră"
+          }
+        }
+      }
+    },
+    "Units" : {
+      "comment" : "The long unit display string for international units of insulin",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "単位"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unități"
+          }
+        }
+      }
+    },
+    "Units/hour" : {
+      "comment" : "The long unit display string for international units of insulin per hour",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U/時"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unități/oră"
+          }
+        }
+      }
+    },
+    "Unset" : {
+      "comment" : "Title for Unset insulin type",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير معيَّن"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non impostato"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instelling verwijderen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не указан"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenastavený"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obestämt"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa được đặt"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unset"
+          }
+        }
+      }
+    },
+    "Update Available" : {
+      "comment" : "Description of informational software update needed",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizare disponibilă"
+          }
+        }
+      }
+    },
+    "Workout" : {
+      "comment" : "Title for workout mode",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "運動"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activitate sportivă"
+          }
+        }
+      }
+    },
+    "Your Basal Rate of insulin is the number of units per hour that you want to use to cover your background insulin needs." : {
+      "comment" : "Descriptive text for basal rate",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rata bazală de insulină este numărul de unități pe oră pe care doriți să le utilizați pentru a acoperi necesarul bazal de insulina al organismului."
+          }
+        }
+      }
+    },
+    "Your Carb Ratio is the number of grams of carbohydrates covered by one unit of insulin." : {
+      "comment" : "Descriptive text for carb ratio",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raportul carbohidrați/insulina este numărul de grame de carbohidrați acoperiți de o unitate de insulină."
+          }
+        }
+      }
+    },
+    "Your Insulin Sensitivities refer to the drop in glucose expected from one unit of insulin." : {
+      "comment" : "Descriptive text for insulin sensitivity",
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Factorul de sensibilitate la insulină se referă la scăderea glicemiei determinata de o unitate de insulină."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
